@@ -12,7 +12,7 @@ To run more than one script on a board, click the blue *+* next to the URL field
 
 Name | Description | URL
 --- | --- | ---
-[Card age color](card-age-color/) | Colors cards green, yellow, orange, then blinking red by time in their current column (18h / 36h / 54h). | `https://cdn.jsdelivr.net/gh/Goff-Davis-Operating-Co/kanban-scripts@v1.0/card-age-color/card-age-color.js`
+[Card age color](card-age-color/) | Colors cards green, yellow, orange, then red by time in their current column (18h / 36h / 54h). | `https://cdn.jsdelivr.net/gh/Goff-Davis-Operating-Co/kanban-scripts@v1.3/card-age-color/card-age-color.js`
 [Task name hint](task-name-hint/) | Replaces the "give this task a name..." hint in the card form with a per-board naming convention. | `https://cdn.jsdelivr.net/gh/Goff-Davis-Operating-Co/kanban-scripts@v1.2/task-name-hint/task-name-hint.js`
 
 ## Where they're used

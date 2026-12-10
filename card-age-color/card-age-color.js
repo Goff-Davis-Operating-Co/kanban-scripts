@@ -8,9 +8,6 @@
     { name: 'green',  afterHours: 0,  color: '#43a047', text: '#fff' }
   ];
 
-  // Red cards blink when true.
-  var BLINK_RED = true;
-
   // Task attribute the age is measured from. 'moved_at' is when the card last
   // changed column, so the clock resets on every move. Use 'created_at' to
   // measure total age instead.
@@ -21,12 +18,6 @@
     css += "kt-task.card-age-" + stage.name + " { background: " + stage.color + " !important; }\n";
     css += "kt-task.card-age-" + stage.name + ", kt-task.card-age-" + stage.name + " * { color: " + stage.text + " !important; }\n";
   });
-  if (BLINK_RED) {
-    // An !important background can't be animated, so darken with an inset shadow.
-    css += "@keyframes card-age-blink { 50% { box-shadow: inset 0 0 0 1000px #8e0000, 0 0 0 3px #e53935; } }\n";
-    css += "kt-task.card-age-red { animation: card-age-blink 1s step-start infinite; }\n";
-    css += "@media (prefers-reduced-motion: reduce) { kt-task.card-age-red { animation: none; } }\n";
-  }
   $('<style>').html(css).appendTo('head');
 
   var since = function(task) {
